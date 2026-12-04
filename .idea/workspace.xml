@@ -1,37 +1,129 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="804c260f-4cc7-459b-a3d9-0c93fcbe4c9e" name="Changes" comment="" />
+    <list default="true" id="804c260f-4cc7-459b-a3d9-0c93fcbe4c9e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/numpy_day1.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/PythonProject5.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PythonProject5.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4,
-  "fromUser": false
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;PavloXm&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/PavloXm/numpy_pandas.git&quot;,
+    &quot;accountId&quot;: &quot;ab81151b-1656-4bea-8544-8315ef80e9ae&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0072735341998709" />
+      <entry key="MS500" value="1.5588146114653405" />
+      <entry key="S2" value="3.434586562677159" />
+      <entry key="S5" value="6.274889981941093" />
+      <entry key="S10" value="9.971177976882345" />
+      <entry key="S30" value="18.41860668947949" />
+      <entry key="S60" value="23.72993134305532" />
+      <entry key="M2" value="29.47593058761595" />
+      <entry key="M5" value="39.17599253315034" />
+      <entry key="M10" value="54.93813580583565" />
+      <entry key="M15" value="70.46274385659913" />
+      <entry key="M30" value="106.63514789425784" />
+      <entry key="H1" value="145.35697336338893" />
+      <entry key="H2" value="175.69926219180272" />
+      <entry key="H4" value="195.05044938200217" />
+      <entry key="D1" value="213.8937962222866" />
+      <entry key="W1" value="217.40605747750726" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.2621381236655933E-141" />
+      <entry key="S2" value="6.253396931237098E-36" />
+      <entry key="S5" value="1.0566722373379675E-14" />
+      <entry key="S10" value="1.3952797396037764E-7" />
+      <entry key="S30" value="0.008152466848809048" />
+      <entry key="S60" value="0.12777481282699105" />
+      <entry key="M2" value="0.5303461000916334" />
+      <entry key="M5" value="1.7402714171297753" />
+      <entry key="M10" value="3.686592473867925" />
+      <entry key="M15" value="5.29154660836069" />
+      <entry key="M30" value="8.33481812689776" />
+      <entry key="H1" value="10.961123719244142" />
+      <entry key="H2" value="12.752889755224688" />
+      <entry key="H4" value="13.811202825523388" />
+      <entry key="D1" value="14.791981650823107" />
+      <entry key="W1" value="14.97002934279301" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9595202975397888" />
+      <entry key="MS500" value="1.5435080853038108" />
+      <entry key="S2" value="3.4265554492351633" />
+      <entry key="S5" value="6.269053736483495" />
+      <entry key="S10" value="9.965240077688444" />
+      <entry key="S30" value="18.41872152235743" />
+      <entry key="S60" value="23.84667965104405" />
+      <entry key="M2" value="29.991344962936456" />
+      <entry key="M5" value="40.89680564985124" />
+      <entry key="M10" value="58.59812670403719" />
+      <entry key="M15" value="75.7257751301599" />
+      <entry key="M30" value="114.94516911679824" />
+      <entry key="H1" value="156.30122681371043" />
+      <entry key="H2" value="188.44223005437172" />
+      <entry key="H4" value="208.85626002826515" />
+      <entry key="D1" value="228.68481342902484" />
+      <entry key="W1" value="232.37594734996034" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3Mgvf5xOrNDPSyYARoUvv8GIjHA" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;day1__numpy&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -51,5 +143,16 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/main.py</url>
+          <line>8</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
